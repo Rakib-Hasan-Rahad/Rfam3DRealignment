@@ -1,0 +1,16 @@
+step	count	families
+RNA chains in the Rfam 3D mapping (in the PDB, RNA)	12612	
+seed sequences removed: ambiguous letters	474	
+chains removed: N or X in the PDB sequence	835	
+chain regions matching a seed sequence at 100% identity	2459	110
+regions removed: modified nucleotide	380	
+regions removed: no residue has coordinates	5	
+regions kept	2074	100
+seed sequences with a 3D structure (one structure each)	259	100
+  of these with a species	231	
+pairs of different species, same family	805	22
+  structures in these pairs	144	
+pairs aligned by STAR3D	800	
+pairs removed by F1 or F2	109	
+final pairs	696	12
+  structures in the final pairs	107	

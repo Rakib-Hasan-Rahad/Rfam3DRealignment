@@ -1,0 +1,6 @@
+RDGs	n	STAR3D closer	% STAR3D closer	Rfam closer	% Rfam closer	median Rfam (Å)	median STAR3D (Å)	< c
+ungapped RDGs (both matchings residue–residue)	14945	11352	76.0	3592	24.0	5.79	3.51	
+  paired ungapped	12992	9855	75.9	3136	24.1	5.63	3.43	
+  unpaired ungapped	1953	1497	76.7	456	23.3	6.85	4.54	
+gapped RDGs, residue–residue matching from Rfam	5107					8.75		1,074 (21.0%)
+gapped RDGs, residue–residue matching from STAR3D	1880						3.79	1,227 (65.3%)

@@ -1,0 +1,4 @@
+discordant matchings	n	in loop regions	% in loop	loop: noncanonical	loop: % noncanonical	loop: canonical only	loop: % canonical only	loop: no base pair	loop: % no base pair
+all	34102	18867	55.3	4633	24.6	1762	9.3	12472	66.1
+Rfam only	14855	8590	57.8	2693	31.4	1077	12.5	4820	56.1
+STAR3D only	19247	10277	53.4	1940	18.9	685	6.7	7652	74.5

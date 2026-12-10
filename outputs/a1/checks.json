@@ -1,0 +1,27 @@
+{
+ "checks": {
+  "S: crossing residue-residue matchings": 0,
+  "S: residue of A not exactly once": 0,
+  "S: residue of B not exactly once": 0,
+  "T residue-residue matchings without a C1' distance": 193,
+  "T residue-residue matchings without a bead distance": 30,
+  "T residue-residue matchings without a centre distance": 255,
+  "T: crossing residue-residue matchings": 0,
+  "T: residue of A not exactly once": 0,
+  "T: residue of B not exactly once": 0,
+  "T: residue-residue matching on a residue without coordinates": 0,
+  "base pair on a residue without coordinates": 0,
+  "filter outcome differs from d5_filters": 0,
+  "pairs missing -p superposition": 0,
+  "residue-residue matchings with a bead distance over fewer than 5 beads": 837,
+  "residues with coordinates but no C1' atom": 107,
+  "residues with coordinates but without C1' or a complete base ring": 163,
+  "staged residues outside the seed sequence": 0
+ },
+ "matchings": 113868,
+ "pairs": 805,
+ "pairs_passing_filters": 696,
+ "pairs_with_alignment": 800,
+ "pairs_with_chain_used_twice": 31,
+ "pairs_with_residues_without_coords": 544
+}

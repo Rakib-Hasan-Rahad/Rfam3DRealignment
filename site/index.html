@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rfam3DRealignment: Rfam seed alignments checked against RNA 3D structures</title>
+<meta name="description" content="Rfam seed alignments compared with STAR3D structural alignments on 696 pairs of RNA 3D structures; discordant residues resolved by base pairing and spatial proximity; refined alignments, dataset and interactive 3D explorer.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='9' cy='9' r='5' fill='%23E97132'/%3E%3Ccircle cx='23' cy='23' r='5' fill='%2300B0F0'/%3E%3Cpath d='M9 14 L23 18' stroke='%237B4BD6' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot o"></span><span class="dot b"></span>Rfam3DRealignment</a>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#dataset">Dataset</a>
+    <a href="#explorer">Explorer</a>
+    <a href="#results">Results</a>
+    <a href="#reproduce">Reproduce</a>
+    <a class="gh" href="https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment">GitHub</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <svg class="hero-art" id="heroArt" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="hero-text">
+    <p class="kicker">RNA 3D structure &times; Rfam seed alignments</p>
+    <h1>Where two alignments disagree,<br>let the 3D structure decide.</h1>
+    <p class="lede">For pairs of RNAs with solved 3D structures from the same Rfam family, we compare the Rfam seed
+      alignment with the STAR3D structural alignment, resolve every residue they align differently using base pairing
+      and spatial proximity, and build a refined alignment.</p>
+    <div class="cta">
+      <a class="btn primary" href="#explorer">Explore the 696 pairs</a>
+      <a class="btn ghost" href="#dataset">Get the dataset</a>
+    </div>
+  </div>
+  <div class="stats" id="heroStats"></div>
+</section>
+
+<main>
+<section id="how" class="band">
+  <h2>How it works</h2>
+  <p class="sub">Four steps, applied to every pair of structures. Orange = Rfam, blue = STAR3D, purple = refined.</p>
+  <div class="steps">
+    <article class="step">
+      <div class="num">1</div>
+      <svg viewBox="0 0 220 110" class="ill" id="ill1"></svg>
+      <h3>Two alignments of one pair</h3>
+      <p>Each residue gets one <b>matching</b> in each alignment: a partner residue or a gap. Matchings found by both
+        alignments are <b>concordant</b>.</p>
+    </article>
+    <article class="step">
+      <div class="num">2</div>
+      <svg viewBox="0 0 220 110" class="ill" id="ill2"></svg>
+      <h3>Residues aligned differently</h3>
+      <p>A residue with two different matchings forms a <b>related discordant group (RDG)</b>. It is <i>paired</i> if
+        one of its residues forms a base pair, otherwise <i>unpaired</i>.</p>
+    </article>
+    <article class="step">
+      <div class="num">3</div>
+      <svg viewBox="0 0 220 110" class="ill" id="ill3"></svg>
+      <h3>Support decides</h3>
+      <p>Paired RDGs get support from base-pairing partners: a matching pair that keeps a base pair in both RNAs
+        (isosteric preferred). Unpaired RDGs get support from the shorter spatial distance. Higher support wins;
+        equal support leaves the RDG unresolved.</p>
+    </article>
+    <article class="step">
+      <div class="num">4</div>
+      <svg viewBox="0 0 220 110" class="ill" id="ill4"></svg>
+      <h3>Refined alignment</h3>
+      <p>Winning matchings, Rfam's canonical consensus base pairs and the concordant matchings become anchors; the
+        residues between anchors are aligned again.</p>
+    </article>
+  </div>
+</section>
+
+<section id="dataset" class="band alt">
+  <h2>Dataset</h2>
+  <p class="sub">RNA 3D structures whose sequence is an Rfam&nbsp;15.1 seed sequence, letter for letter, paired within
+    each family and aligned with STAR3D.</p>
+  <div class="ds-grid">
+    <div class="card">
+      <h3>Rfam families</h3>
+      <div id="famChart" class="famchart"></div>
+    </div>
+    <div class="card">
+      <h3>Download</h3>
+      <ul class="dl">
+        <li><a href="https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment/tree/main/dataset"><b>dataset/</b></a>
+          structures (PDB format), MC-Annotate annotations, STAR3D alignments, <code>structures.tsv</code>,
+          <code>pairs.tsv</code></li>
+        <li><a href="https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment/blob/main/dataset/README.md"><b>dataset/README.md</b></a>
+          file formats and how the dataset was built</li>
+        <li><a href="https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment/releases"><b>Release archives</b></a>
+          input snapshot and large intermediate files, to rerun the pipeline</li>
+      </ul>
+      <div class="funnel" id="funnel"></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="tbl-head"><h3>Structures</h3><input id="structFilter" placeholder="Filter by PDB ID, family, species…" aria-label="Filter structures"></div>
+    <div class="tbl-wrap"><table id="structTable"></table></div>
+  </div>
+</section>
+
+<section id="explorer" class="band">
+  <h2>Explorer</h2>
+  <p class="sub">Pick a pair, then click a residue or an RDG: the evidence is listed and the two residues it could be
+    aligned to are shown in STAR3D's superposition.</p>
+  <div class="explorer">
+    <aside class="picker">
+      <input id="pairSearch" placeholder="Pair, PDB ID or family…" aria-label="Search pairs">
+      <div class="picker-ctl">
+        <select id="famSelect" aria-label="Family"></select>
+        <select id="sortSelect" aria-label="Sort">
+          <option value="id">Sort: pair ID</option>
+          <option value="rdgs">Most RDGs</option>
+          <option value="changed">Most refined changes</option>
+          <option value="star3d">Most STAR3D wins</option>
+          <option value="rfam">Most Rfam wins</option>
+        </select>
+      </div>
+      <div id="pairCount" class="muted small"></div>
+      <ul id="pairList" class="pairlist"></ul>
+    </aside>
+    <div class="workspace">
+      <div id="pairHead" class="pairhead"></div>
+      <div class="legend-row">
+        <span><i class="sw rf"></i>Rfam only</span><span><i class="sw st"></i>STAR3D only</span>
+        <span><i class="sw re"></i>refined differs from Rfam</span><span><i class="sw cc"></i>same in both</span>
+        <span><i class="sw nc"></i>no coordinates</span><span><u>A</u> in a base pair</span>
+      </div>
+      <div id="alnView" class="alnview"></div>
+      <div class="split">
+        <div class="viewer-card">
+          <div id="viewer3d" class="viewer"></div>
+          <div class="viewer-ctl">
+            <label><input type="checkbox" id="showA" checked> RNA A</label>
+            <label><input type="checkbox" id="showB" checked> RNA B</label>
+            <button id="resetView" class="btn tiny">Reset view</button>
+          </div>
+          <div class="vlegend"><span><i class="sw ta"></i>RNA A</span><span><i class="sw tb"></i>RNA B</span>
+            <span><i class="sw gy"></i>RDG residue</span><span><i class="sw rf"></i>Rfam partner</span>
+            <span><i class="sw st"></i>STAR3D partner</span></div>
+        </div>
+        <div id="evidence" class="evidence"></div>
+      </div>
+      <div class="card">
+        <div class="tbl-head"><h3>RDGs of this pair</h3>
+          <select id="rdgFilter" aria-label="Filter RDGs">
+            <option value="">All outcomes</option><option>Rfam</option><option>STAR3D</option>
+            <option>unresolved</option><option>no coordinates</option>
+          </select></div>
+        <div class="tbl-wrap short"><table id="rdgTable"></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="band alt">
+  <h2>Results</h2>
+  <p class="sub">Totals over the 696 pairs. Every number is read from the pipeline outputs in the repository.</p>
+  <div class="res-grid">
+    <div class="card"><h3>Matchings</h3><div id="chMatch"></div><p class="note" id="noteMatch"></p></div>
+    <div class="card"><h3>RDG outcomes</h3><div id="chRdg"></div><p class="note" id="noteRdg"></p></div>
+    <div class="card"><h3>Base pairs of RNA A kept in RNA B</h3><div id="chBp"></div><p class="note" id="noteBp"></p></div>
+    <div class="card"><h3>Refinement</h3><div id="chRef"></div><p class="note" id="noteRef"></p></div>
+  </div>
+</section>
+
+<section id="reproduce" class="band">
+  <h2>Reproduce</h2>
+  <div class="repro">
+    <div class="card">
+      <h3>Check the results (Python only, about a minute)</h3>
+<pre><code>git clone https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment
+cd Rfam3DRealignment
+python3 scripts/fetch_data.py      # release archives -> inputs/, outputs/
+python3 tests/test_toy_cases.py
+python3 scripts/a1_matchings.py
+python3 scripts/a2_resolve.py
+python3 scripts/a3_evaluate.py
+python3 scripts/a4_tables.py
+git status                          # no changes = results reproduced</code></pre>
+    </div>
+    <div class="card">
+      <h3>Rebuild the dataset</h3>
+      <p>Steps <code>d0</code>&ndash;<code>d6</code> rebuild the dataset from Rfam&nbsp;15.1, the PDB and NCBI
+        Taxonomy. They need BLAST+, gemmi, MC-Annotate and STAR3D. The README lists every step and tool.</p>
+      <a class="btn primary" href="https://github.com/Rakib-Hasan-Rahad/Rfam3DRealignment#readme">Open the README</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Rfam3DRealignment</b> &middot; code under the MIT License &middot; data from
+    <a href="https://rfam.org">Rfam 15.1</a>, the <a href="https://www.rcsb.org">Protein Data Bank</a> and
+    <a href="https://www.ncbi.nlm.nih.gov/taxonomy">NCBI Taxonomy</a> &middot; base pairs by MC-Annotate &middot;
+    structural alignments by STAR3D &middot; 3D view by <a href="https://3dmol.org">3Dmol.js</a></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip"></div>
+<script src="lib/3Dmol-min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

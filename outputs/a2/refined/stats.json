@@ -1,0 +1,56 @@
+{
+ "by_type_and_outcome": {
+  "paired gapped | Rfam": 959,
+  "paired gapped | STAR3D": 516,
+  "paired gapped | no coordinates": 2186,
+  "paired gapped | unresolved": 2692,
+  "paired ungapped | Rfam": 3524,
+  "paired ungapped | STAR3D": 4956,
+  "paired ungapped | no coordinates": 240,
+  "paired ungapped | unresolved": 4512,
+  "unpaired gapped | Rfam": 290,
+  "unpaired gapped | STAR3D": 300,
+  "unpaired gapped | no coordinates": 3371,
+  "unpaired gapped | unresolved": 2230,
+  "unpaired ungapped | Rfam": 456,
+  "unpaired ungapped | STAR3D": 1497,
+  "unpaired ungapped | no coordinates": 101
+ },
+ "concordant_distances": 45564,
+ "config": {
+  "concordant_partners": true,
+  "distance": "mean_atoms",
+  "fill_end_segments": false,
+  "gap_scores": [
+   2,
+   -3,
+   5,
+   2
+  ],
+  "idi_max": 2.0,
+  "keep_gap_decisions": false,
+  "no_coords": "rfam_kept",
+  "pair_distance": "sum",
+  "pair_filters": true,
+  "pair_set": "all",
+  "r_rule": "both_canonical"
+ },
+ "m_conflicts": 1410,
+ "m_conflicts_where_distance_overrode_a_stronger_base_pair_decision": 0,
+ "p95": 5.126,
+ "pairs": 696,
+ "pairs_changed": 514,
+ "rdgs": 27830,
+ "refined_matchings": 58214,
+ "refined_not_in_rfam": 2151,
+ "removed_for_conflict_with_R": 2546,
+ "rfam_not_in_refined": 2476,
+ "selections": {
+  "base pair preserved, isosteric": 13310,
+  "base pair preserved, isosteric; shortest summed distance": 2934,
+  "base pair preserved, not isosteric": 5352,
+  "base pair preserved, not isosteric; shortest summed distance": 389,
+  "no candidate matching pair": 720,
+  "no candidate preserves a base pair": 41956
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "F1_fail": 69,
+ "F2_fail": 73,
+ "checks": {
+  "aligned residue without coordinates": 0,
+  "crossing matchings": 0
+ },
+ "filter_fail": 104,
+ "final_families": 12,
+ "final_pairs": 696,
+ "final_structures": 107,
+ "pairs": 805,
+ "with_alignment": 800
+}

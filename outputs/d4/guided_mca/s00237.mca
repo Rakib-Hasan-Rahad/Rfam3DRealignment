@@ -1,0 +1,43 @@
+Residue conformations -------------------------------------------
+A1 : U C3p_endo anti
+A2 : G C3p_endo anti
+A3 : A C3p_endo anti
+A4 : A C3p_endo anti
+A83 : A C3p_endo anti
+A84 : A C3p_endo anti
+A85 : A C3p_endo anti
+A86 : U C3p_endo anti
+A87 : A C3p_endo anti
+A88 : A C3p_endo anti
+A89 : A C2p_endo anti
+A90 : U C2p_endo syn
+A91 : A C3p_endo anti
+A92 : U C3p_endo anti
+A93 : A C3p_endo anti
+A94 : G C3p_endo anti
+A95 : U C2p_endo anti
+A96 : A C3p_endo anti
+A97 : A C3p_endo anti
+A98 : G C3p_endo anti
+A99 : A C3p_endo anti
+Adjacent stackings ----------------------------------------------
+A1-A2 : adjacent_5p upward 
+A2-A3 : adjacent_5p upward 
+A3-A4 : adjacent_5p upward 
+A83-A84 : adjacent_5p upward 
+A84-A85 : adjacent_5p upward 
+A85-A86 : adjacent_5p upward 
+A86-A87 : adjacent_5p upward 
+A87-A88 : adjacent_5p upward 
+A88-A89 : adjacent_5p upward 
+A91-A92 : adjacent_5p upward 
+A92-A93 : adjacent_5p upward 
+A97-A98 : adjacent_5p upward 
+A98-A99 : adjacent_5p upward 
+Non-Adjacent stackings ------------------------------------------
+Number of stackings = 13
+Number of adjacent stackings = 13
+Number of non adjacent stackings = 0
+Base-pairs ------------------------------------------------------
+A1-A84 : U-A Ww/Ww pairing antiparallel cis XX 
+A2-A83 : G-A Ww/Ww pairing antiparallel cis VIII 

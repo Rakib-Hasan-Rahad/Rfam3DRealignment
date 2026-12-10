@@ -1,0 +1,3 @@
+matchings	Rfam |S|	STAR3D |T|	shared |C|	Rfam only	STAR3D only	Jaccard
+all matchings	63373	67765	48518	14855	19247	0.587
+residue–residue matchings	58539	54147	45564	12975	8583	0.679

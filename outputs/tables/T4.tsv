@@ -1,0 +1,6 @@
+RDG type	Rfam	STAR3D	unresolved	no coordinates	total	% STAR3D of resolved
+paired ungapped	3524	4956	4512	240	13232	58.4
+paired gapped	959	516	2692	2186	6353	35.0
+unpaired ungapped	456	1497	0	101	2054	76.7
+unpaired gapped	290	300	2230	3371	6191	50.8
+all	5229	7269	9434	5898	27830	58.2

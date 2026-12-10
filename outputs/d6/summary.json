@@ -1,0 +1,12 @@
+{
+ "atoms_rcsb": 399286,
+ "atoms_staged": 399286,
+ "families": 12,
+ "final_pairs": 696,
+ "final_pairs_wrong_family_or_same_species": 0,
+ "identical_atom_sets": true,
+ "max_coordinate_difference": 0.001,
+ "regions_not_equal_to_seed": 0,
+ "residues_not_ACGU_or_not_seed_letter": 0,
+ "structures_checked_against_rcsb": 144
+}

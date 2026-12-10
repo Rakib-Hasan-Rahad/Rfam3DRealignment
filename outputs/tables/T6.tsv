@@ -1,0 +1,4 @@
+alignment	residue–residue matchings	base pairs conserved	canonical	noncanonical	isosteric	% of base pairs of A	median distance (Å)
+Rfam	58539	16953	13657	3296	14375	77.1	1.929
+STAR3D	54147	16987	13549	3438	14294	77.2	1.811
+refined	58214	17209	13788	3421	14559	78.2	1.884

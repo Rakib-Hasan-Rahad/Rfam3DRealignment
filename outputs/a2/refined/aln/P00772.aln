@@ -1,0 +1,11 @@
+# P00772 RF00169 A=S00144 (2xxa_F) B=S00145 (5gad_1)
+
+Rfam
+  A -----------------------------AACCUGGUCAGAGCCGGAAGGCAGCAGCCAU--------------A-----------------------
+  B UGUUGGUUCUCCCGCAACGCUACUCUGUUUACCAGGUCAGGUCCGGAAGGAAGCAGCCAAGGCAGAUGACGCGUGUGCCGGGAUGUAGCUGGCAGGGC
+                            *    *****                        **    **                                
+
+refined
+  A AACC------------------------U---------GGUCAGAGCCGGAAGGCAGCAGCC------AU--------A-----------------------
+  B ----UGUUGGUUCUCCCGCAACGCUACUCUGUUUACCAGGUCAGGUCCGGAAGGAAGCAGCCAAGGCAGAUGACGCGUGUGCCGGGAUGUAGCUGGCAGGGC
+    ****                        *    *****                        **    **                                

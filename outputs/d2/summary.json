@@ -1,0 +1,114 @@
+{
+ "entries_in_pairs": 135,
+ "matched": 2459,
+ "missing_taxa": 0,
+ "ok": 2074,
+ "ok_families": 100,
+ "pair_families": 22,
+ "pairs": 805,
+ "pairs_by_family": [
+  [
+   "RF00005",
+   524
+  ],
+  [
+   "RF00001",
+   171
+  ],
+  [
+   "RF00002",
+   20
+  ],
+  [
+   "RF00162",
+   17
+  ],
+  [
+   "RF00458",
+   16
+  ],
+  [
+   "RF00015",
+   15
+  ],
+  [
+   "RF00027",
+   7
+  ],
+  [
+   "RF01852",
+   6
+  ],
+  [
+   "RF00023",
+   5
+  ],
+  [
+   "RF00169",
+   5
+  ],
+  [
+   "RF00004",
+   3
+  ],
+  [
+   "RF02340",
+   3
+  ],
+  [
+   "RF03013",
+   3
+  ],
+  [
+   "RF00026",
+   2
+  ],
+  [
+   "RF00029",
+   1
+  ],
+  [
+   "RF00059",
+   1
+  ],
+  [
+   "RF00166",
+   1
+  ],
+  [
+   "RF00177",
+   1
+  ],
+  [
+   "RF00442",
+   1
+  ],
+  [
+   "RF00622",
+   1
+  ],
+  [
+   "RF02546",
+   1
+  ],
+  [
+   "RF03087",
+   1
+  ]
+ ],
+ "sequence_families": 100,
+ "sequences": 259,
+ "species_problems": {
+  "no organism named (NCBI taxon 12908)": 4,
+  "no organism named (NCBI taxon 32630)": 20,
+  "no organism named (NCBI taxon 408172)": 3,
+  "no species-rank ancestor": 1
+ },
+ "status": {
+  "excluded: modified nucleotide": 380,
+  "excluded: no residue has coordinates": 5,
+  "ok": 2074
+ },
+ "structures_in_pairs": 144,
+ "with_species": 231
+}

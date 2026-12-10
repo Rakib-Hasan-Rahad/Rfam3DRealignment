@@ -1,0 +1,19 @@
+# large files: release archives (python3 scripts/fetch_data.py)
+/inputs/rfam/
+/inputs/pdb/
+/inputs/taxonomy/
+/inputs/rcsb_modelserver/
+/outputs/d0/map_chains.tsv
+/outputs/d0/rcsb_entries.json.gz
+/outputs/d3/PDB/
+/outputs/d5/aln/
+*.tar.gz
+# local website preview
+/site/structures/
+# system and editor files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.docx
+~$*

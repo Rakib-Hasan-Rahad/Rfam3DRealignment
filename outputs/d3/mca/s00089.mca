@@ -1,0 +1,95 @@
+Residue conformations -------------------------------------------
+A36 : A C3p_endo syn
+A37 : C C3p_exo anti
+A38 : G C3p_endo anti
+A39 : A C2p_exo anti
+A40 : U C3p_endo anti
+A41 : A C3p_endo anti
+A42 : C C3p_endo anti
+A43 : A C3p_endo anti
+A44 : G C3p_endo anti
+A45 : A C3p_endo anti
+A46 : G C2p_endo syn
+A47 : A C2p_endo syn
+A48 : A C3p_endo anti
+A49 : G C2p_endo syn
+A50 : A C3p_endo anti
+A51 : U C4p_exo anti
+A52 : U C2p_endo anti
+A53 : A C3p_endo anti
+A54 : G C3p_endo anti
+A55 : C C3p_endo anti
+A56 : A C3p_endo anti
+A57 : U C3p_endo anti
+A58 : G C3p_endo anti
+A59 : G C3p_endo anti
+A60 : C C3p_endo anti
+A61 : C C3p_endo anti
+A62 : C C3p_endo anti
+A63 : C C3p_endo anti
+A64 : U C3p_endo anti
+A65 : G C3p_endo anti
+A66 : C C3p_endo anti
+A67 : G C3p_endo anti
+A68 : C C3p_endo anti
+A69 : A C3p_endo anti
+A70 : A C3p_endo anti
+A71 : G C3p_endo anti
+A72 : G C3p_endo anti
+A73 : A C3p_endo anti
+A74 : U C3p_endo anti
+A75 : G C3p_endo anti
+A76 : A C3p_endo anti
+A77 : C C2p_endo anti
+A78 : A C3p_endo anti
+A85 : U C3p_endo anti
+A86 : U C3p_endo anti
+A87 : C C3p_endo anti
+A88 : G C3p_endo anti
+A89 : U C3p_endo anti
+A90 : G C3p_endo anti
+A91 : A C3p_endo anti
+A92 : A C3p_endo anti
+A93 : G C3p_endo anti
+A94 : C C3p_endo anti
+A95 : G C3p_endo anti
+A96 : U C3p_endo anti
+A102 : A C2p_endo syn
+A103 : U C2p_endo anti
+A104 : U C4p_exo anti
+A105 : U unknown unknown
+Adjacent stackings ----------------------------------------------
+A39-A40 : adjacent_5p upward 
+A41-A42 : adjacent_5p upward 
+A42-A43 : adjacent_5p upward 
+A43-A44 : adjacent_5p upward 
+A47-A48 : adjacent_5p outward pairing 
+A53-A54 : adjacent_5p upward 
+A54-A55 : adjacent_5p upward 
+A55-A56 : adjacent_5p upward 
+A56-A57 : adjacent_5p upward 
+A58-A59 : adjacent_5p upward 
+A59-A60 : adjacent_5p upward 
+A65-A66 : adjacent_5p upward 
+A67-A68 : adjacent_5p upward 
+A68-A69 : adjacent_5p upward 
+A69-A70 : adjacent_5p upward 
+A70-A71 : adjacent_5p upward 
+A71-A72 : adjacent_5p upward 
+A72-A73 : adjacent_5p upward 
+A73-A74 : adjacent_5p upward 
+A75-A76 : adjacent_5p upward 
+A85-A86 : adjacent_5p upward 
+A88-A89 : adjacent_5p upward 
+A90-A91 : adjacent_5p upward 
+A91-A92 : adjacent_5p upward 
+A92-A93 : adjacent_5p upward 
+A93-A94 : adjacent_5p upward 
+A94-A95 : adjacent_5p upward 
+Non-Adjacent stackings ------------------------------------------
+A45-A47 : inward 
+Number of stackings = 28
+Number of adjacent stackings = 27
+Number of non adjacent stackings = 1
+Base-pairs ------------------------------------------------------
+A47-A48 : A-A O2'/Hh adjacent_5p outward pairing 

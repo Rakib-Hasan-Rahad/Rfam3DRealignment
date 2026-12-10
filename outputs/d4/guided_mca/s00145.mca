@@ -1,0 +1,99 @@
+Residue conformations -------------------------------------------
+A24 : U C3p_endo anti
+A25 : C C3p_endo anti
+A26 : U C3p_endo anti
+A27 : G C3p_endo anti
+A28 : U C3p_endo anti
+A29 : U C4p_exo anti
+A30 : U C3p_endo anti
+A31 : A C3p_endo anti
+A32 : C C3p_endo anti
+A33 : C C3p_endo anti
+A34 : A C3p_endo syn
+A35 : G C3p_endo anti
+A36 : G C3p_endo anti
+A37 : U C3p_endo anti
+A38 : C C3p_endo anti
+A39 : A C3p_endo anti
+A40 : G C3p_endo anti
+A41 : G C3p_endo anti
+A42 : U C3p_endo anti
+A43 : C C3p_endo anti
+A44 : C C3p_endo anti
+A45 : G C3p_endo anti
+A46 : G C3p_endo anti
+A47 : A C3p_endo anti
+A48 : A C3p_endo anti
+A49 : G C3p_endo anti
+A50 : G C3p_endo anti
+A51 : A C3p_endo anti
+A52 : A C3p_endo anti
+A53 : G C3p_endo anti
+A54 : C C3p_endo anti
+A55 : A C3p_endo anti
+A56 : G C3p_endo anti
+A57 : C C3p_endo anti
+A58 : C C3p_endo anti
+A59 : A C3p_endo syn
+A60 : A C3p_endo anti
+A61 : G C3p_endo anti
+A62 : G C4p_exo anti
+A63 : C C3p_endo anti
+A64 : A C3p_endo anti
+A65 : G C3p_endo anti
+A66 : A C3p_endo anti
+Adjacent stackings ----------------------------------------------
+A27-A28 : adjacent_5p upward 
+A28-A29 : adjacent_5p upward 
+A31-A32 : adjacent_5p upward 
+A34-A35 : adjacent_5p outward 
+A35-A36 : adjacent_5p upward 
+A36-A37 : adjacent_5p upward 
+A39-A40 : adjacent_5p upward 
+A40-A41 : adjacent_5p upward 
+A41-A42 : adjacent_5p upward 
+A44-A45 : adjacent_5p upward 
+A46-A47 : adjacent_5p upward 
+A47-A48 : adjacent_5p upward 
+A49-A50 : adjacent_5p upward 
+A50-A51 : adjacent_5p upward 
+A51-A52 : adjacent_5p upward 
+A52-A53 : adjacent_5p upward 
+A54-A55 : adjacent_5p upward 
+A55-A56 : adjacent_5p upward 
+A56-A57 : adjacent_5p upward 
+A58-A59 : adjacent_5p inward 
+A59-A60 : adjacent_5p outward 
+A61-A62 : adjacent_5p upward 
+A62-A63 : adjacent_5p upward 
+A64-A65 : adjacent_5p upward 
+A65-A66 : adjacent_5p upward 
+Non-Adjacent stackings ------------------------------------------
+A39-A55 : outward 
+A45-A49 : outward 
+Number of stackings = 27
+Number of adjacent stackings = 25
+Number of non adjacent stackings = 2
+Base-pairs ------------------------------------------------------
+A24-A66 : U-A Ww/Ww pairing antiparallel cis XX 
+A25-A65 : C-G Ww/Ww pairing antiparallel cis XIX 
+A26-A64 : U-A Ww/Ww pairing antiparallel cis XX 
+A28-A62 : U-G Ws/Ww pairing antiparallel cis XXVIII 
+A29-A61 : U-G Ws/Ww pairing antiparallel cis XXVIII 
+A30-A60 : U-A Ww/Ww pairing antiparallel cis XX 
+A34-A59 : A-A Wh/Hh pairing antiparallel trans 36 
+A35-A58 : G-C Ww/Ww pairing antiparallel cis XIX 
+A36-A57 : G-C Ww/Ww pairing antiparallel cis XIX 
+A37-A56 : U-G Ws/Ww pairing antiparallel cis XXVIII 
+A38-A54 : C-C Ww/O2P Bh/O2P pairing 
+A38-A55 : C-A Ss/Hw O2'/Bh pairing antiparallel trans one_hbond 77 
+A39-A53 : A-G O2P/Ww O2P/Bs pairing 
+A39-A54 : A-C Hh/Ww pairing antiparallel trans XXV 
+A40-A53 : G-G Hw/Sw pairing antiparallel trans one_hbond 112 
+A41-A52 : G-A Ww/Ww pairing antiparallel cis 
+A42-A51 : U-A Ww/Ww pairing antiparallel cis one_hbond 
+A43-A50 : C-G Ww/Ww pairing antiparallel cis XIX 
+A44-A49 : C-G Ww/Ww pairing antiparallel cis XIX 
+A45-A47 : G-A O2'/Bh O2'/Hh Ww/O2P pairing 
+A45-A48 : G-A Sw/Hh pairing antiparallel trans one_hbond 
+A27-A63 : G-C Ww/Ww pairing antiparallel cis XIX 

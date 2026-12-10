@@ -1,0 +1,11 @@
+# P00770 RF00169 A=S00142 (1lng_B) B=S00145 (5gad_1)
+
+Rfam
+  A -----------------------------AACCCCGCCAGGCCCGGAAGGGAGCAACGGUAG------------------------------------
+  B UGUUGGUUCUCCCGCAACGCUACUCUGUUUACCAGGUCAGGUCCGGAAGGAAGCAGCCAAGGCAGAUGACGCGUGUGCCGGGAUGUAGCUGGCAGGGC
+                                                                **                                    
+
+refined
+  A -----------------------------AACCCCGCCAGGCCCGGAAGGGAGCAACGGUAG--------------------------------------
+  B UGUUGGUUCUCCCGCAACGCUACUCUGUUUACCAGGUCAGGUCCGGAAGGAAGCAGCCAA--GGCAGAUGACGCGUGUGCCGGGAUGUAGCUGGCAGGGC
+                                                                ****                                    

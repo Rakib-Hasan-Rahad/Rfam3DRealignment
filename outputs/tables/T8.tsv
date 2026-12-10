@@ -1,0 +1,13 @@
+quantity	value
+pairs	696
+RDGs	27830
+cutoff c (95th percentile of concordant distances, Å)	5.126
+conflicts in M resolved (Algorithm 1 line 9)	1410
+matchings of M removed for a conflict with R or C	2546
+matchings added by gap filling	2858
+refined residue–residue matchings	58214
+refined matchings not in Rfam	2151
+Rfam matchings not in the refined alignment	2476
+pairs whose alignment changed	514
+pairs: refined conserves more base pairs than Rfam	153
+pairs: refined conserves fewer base pairs than Rfam	8

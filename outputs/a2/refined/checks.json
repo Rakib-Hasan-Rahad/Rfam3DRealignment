@@ -1,0 +1,15 @@
+{
+ "C not kept": 0,
+ "R matching not in S": 0,
+ "R not kept": 0,
+ "RDG without a decision line": 0,
+ "RDG without coordinates whose Rfam matching is gapped": 0,
+ "Rfam matching of a residue without coordinates not kept": 0,
+ "concordant gap realigned": 0,
+ "crossing matchings": 0,
+ "gap decision realigned by gap filling": 0,
+ "pairs where swapping A and B changes the anchors U": 0,
+ "pairs where swapping A and B changes the refined alignment": 0,
+ "residue of A matched twice": 0,
+ "residue of B matched twice": 0
+}

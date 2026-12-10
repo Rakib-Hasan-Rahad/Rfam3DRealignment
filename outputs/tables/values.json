@@ -1,0 +1,418 @@
+{
+ "T2": [
+  {
+   "Jaccard": "0.587",
+   "Rfam only": 14855,
+   "Rfam |S|": 63373,
+   "STAR3D only": 19247,
+   "STAR3D |T|": 67765,
+   "matchings": "all matchings",
+   "shared |C|": 48518
+  },
+  {
+   "Jaccard": "0.679",
+   "Rfam only": 12975,
+   "Rfam |S|": 58539,
+   "STAR3D only": 8583,
+   "STAR3D |T|": 54147,
+   "matchings": "residue\u2013residue matchings",
+   "shared |C|": 45564
+  }
+ ],
+ "T3": [
+  {
+   "% in loop": "55.3",
+   "discordant matchings": "all",
+   "in loop regions": 18867,
+   "loop: % canonical only": "9.3",
+   "loop: % no base pair": "66.1",
+   "loop: % noncanonical": "24.6",
+   "loop: canonical only": 1762,
+   "loop: no base pair": 12472,
+   "loop: noncanonical": 4633,
+   "n": 34102
+  },
+  {
+   "% in loop": "57.8",
+   "discordant matchings": "Rfam only",
+   "in loop regions": 8590,
+   "loop: % canonical only": "12.5",
+   "loop: % no base pair": "56.1",
+   "loop: % noncanonical": "31.4",
+   "loop: canonical only": 1077,
+   "loop: no base pair": 4820,
+   "loop: noncanonical": 2693,
+   "n": 14855
+  },
+  {
+   "% in loop": "53.4",
+   "discordant matchings": "STAR3D only",
+   "in loop regions": 10277,
+   "loop: % canonical only": "6.7",
+   "loop: % no base pair": "74.5",
+   "loop: % noncanonical": "18.9",
+   "loop: canonical only": 685,
+   "loop: no base pair": 7652,
+   "loop: noncanonical": 1940,
+   "n": 19247
+  }
+ ],
+ "T4": [
+  {
+   "% STAR3D of resolved": "58.4",
+   "RDG type": "paired ungapped",
+   "Rfam": 3524,
+   "STAR3D": 4956,
+   "no coordinates": 240,
+   "total": 13232,
+   "unresolved": 4512
+  },
+  {
+   "% STAR3D of resolved": "35.0",
+   "RDG type": "paired gapped",
+   "Rfam": 959,
+   "STAR3D": 516,
+   "no coordinates": 2186,
+   "total": 6353,
+   "unresolved": 2692
+  },
+  {
+   "% STAR3D of resolved": "76.7",
+   "RDG type": "unpaired ungapped",
+   "Rfam": 456,
+   "STAR3D": 1497,
+   "no coordinates": 101,
+   "total": 2054,
+   "unresolved": 0
+  },
+  {
+   "% STAR3D of resolved": "50.8",
+   "RDG type": "unpaired gapped",
+   "Rfam": 290,
+   "STAR3D": 300,
+   "no coordinates": 3371,
+   "total": 6191,
+   "unresolved": 2230
+  },
+  {
+   "% STAR3D of resolved": "58.2",
+   "RDG type": "all",
+   "Rfam": 5229,
+   "STAR3D": 7269,
+   "no coordinates": 5898,
+   "total": 27830,
+   "unresolved": 9434
+  }
+ ],
+ "T5": [
+  {
+   "% Rfam closer": "24.0",
+   "% STAR3D closer": "76.0",
+   "< c": "",
+   "RDGs": "ungapped RDGs (both matchings residue\u2013residue)",
+   "Rfam closer": 3592,
+   "STAR3D closer": 11352,
+   "median Rfam (\u00c5)": "5.79",
+   "median STAR3D (\u00c5)": "3.51",
+   "n": 14945
+  },
+  {
+   "% Rfam closer": "24.1",
+   "% STAR3D closer": "75.9",
+   "< c": "",
+   "RDGs": "  paired ungapped",
+   "Rfam closer": 3136,
+   "STAR3D closer": 9855,
+   "median Rfam (\u00c5)": "5.63",
+   "median STAR3D (\u00c5)": "3.43",
+   "n": 12992
+  },
+  {
+   "% Rfam closer": "23.3",
+   "% STAR3D closer": "76.7",
+   "< c": "",
+   "RDGs": "  unpaired ungapped",
+   "Rfam closer": 456,
+   "STAR3D closer": 1497,
+   "median Rfam (\u00c5)": "6.85",
+   "median STAR3D (\u00c5)": "4.54",
+   "n": 1953
+  },
+  {
+   "% Rfam closer": "",
+   "% STAR3D closer": "",
+   "< c": "1,074 (21.0%)",
+   "RDGs": "gapped RDGs, residue\u2013residue matching from Rfam",
+   "Rfam closer": "",
+   "STAR3D closer": "",
+   "median Rfam (\u00c5)": "8.75",
+   "median STAR3D (\u00c5)": "",
+   "n": 5107
+  },
+  {
+   "% Rfam closer": "",
+   "% STAR3D closer": "",
+   "< c": "1,227 (65.3%)",
+   "RDGs": "gapped RDGs, residue\u2013residue matching from STAR3D",
+   "Rfam closer": "",
+   "STAR3D closer": "",
+   "median Rfam (\u00c5)": "",
+   "median STAR3D (\u00c5)": "3.79",
+   "n": 1880
+  }
+ ],
+ "T6": [
+  {
+   "% of base pairs of A": "77.1",
+   "alignment": "Rfam",
+   "base pairs conserved": 16953,
+   "canonical": 13657,
+   "isosteric": 14375,
+   "median distance (\u00c5)": 1.929,
+   "noncanonical": 3296,
+   "residue\u2013residue matchings": 58539
+  },
+  {
+   "% of base pairs of A": "77.2",
+   "alignment": "STAR3D",
+   "base pairs conserved": 16987,
+   "canonical": 13549,
+   "isosteric": 14294,
+   "median distance (\u00c5)": 1.811,
+   "noncanonical": 3438,
+   "residue\u2013residue matchings": 54147
+  },
+  {
+   "% of base pairs of A": "78.2",
+   "alignment": "refined",
+   "base pairs conserved": 17209,
+   "canonical": 13788,
+   "isosteric": 14559,
+   "median distance (\u00c5)": 1.884,
+   "noncanonical": 3421,
+   "residue\u2013residue matchings": 58214
+  }
+ ],
+ "T6_one_side": {
+  "bp_A": 21997,
+  "canonical": {
+   "Rfam only": 618,
+   "STAR3D only": 578,
+   "both": 12938
+  },
+  "noncanonical": {
+   "Rfam only": 369,
+   "STAR3D only": 443,
+   "both": 3028
+  }
+ },
+ "T7": [
+  {
+   "RDGs": 18884,
+   "canonical Rfam": 7658,
+   "canonical STAR3D": 7410,
+   "canonical refined": 7686,
+   "family": "RF00005",
+   "noncanonical Rfam": 1430,
+   "noncanonical STAR3D": 1556,
+   "noncanonical refined": 1461,
+   "pairs": 463,
+   "to Rfam": 3257,
+   "to STAR3D": 4410
+  },
+  {
+   "RDGs": 5670,
+   "canonical Rfam": 4773,
+   "canonical STAR3D": 4943,
+   "canonical refined": 4866,
+   "family": "RF00001",
+   "noncanonical Rfam": 1522,
+   "noncanonical STAR3D": 1541,
+   "noncanonical refined": 1600,
+   "pairs": 170,
+   "to Rfam": 1284,
+   "to STAR3D": 2137
+  },
+  {
+   "RDGs": 1108,
+   "canonical Rfam": 374,
+   "canonical STAR3D": 365,
+   "canonical refined": 377,
+   "family": "RF00002",
+   "noncanonical Rfam": 200,
+   "noncanonical STAR3D": 209,
+   "noncanonical refined": 218,
+   "pairs": 20,
+   "to Rfam": 194,
+   "to STAR3D": 297
+  },
+  {
+   "RDGs": 665,
+   "canonical Rfam": 411,
+   "canonical STAR3D": 379,
+   "canonical refined": 411,
+   "family": "RF00162",
+   "noncanonical Rfam": 71,
+   "noncanonical STAR3D": 64,
+   "noncanonical refined": 71,
+   "pairs": 16,
+   "to Rfam": 323,
+   "to STAR3D": 89
+  },
+  {
+   "RDGs": 572,
+   "canonical Rfam": 133,
+   "canonical STAR3D": 137,
+   "canonical refined": 133,
+   "family": "RF00027",
+   "noncanonical Rfam": 10,
+   "noncanonical STAR3D": 11,
+   "noncanonical refined": 10,
+   "pairs": 7,
+   "to Rfam": 39,
+   "to STAR3D": 171
+  },
+  {
+   "RDGs": 466,
+   "canonical Rfam": 59,
+   "canonical STAR3D": 59,
+   "canonical refined": 59,
+   "family": "RF00015",
+   "noncanonical Rfam": 8,
+   "noncanonical STAR3D": 8,
+   "noncanonical refined": 8,
+   "pairs": 6,
+   "to Rfam": 16,
+   "to STAR3D": 0
+  },
+  {
+   "RDGs": 237,
+   "canonical Rfam": 132,
+   "canonical STAR3D": 131,
+   "canonical refined": 135,
+   "family": "RF01852",
+   "noncanonical Rfam": 22,
+   "noncanonical STAR3D": 20,
+   "noncanonical refined": 20,
+   "pairs": 5,
+   "to Rfam": 58,
+   "to STAR3D": 103
+  },
+  {
+   "RDGs": 108,
+   "canonical Rfam": 17,
+   "canonical STAR3D": 18,
+   "canonical refined": 18,
+   "family": "RF00169",
+   "noncanonical Rfam": 10,
+   "noncanonical STAR3D": 6,
+   "noncanonical refined": 9,
+   "pairs": 3,
+   "to Rfam": 36,
+   "to STAR3D": 25
+  },
+  {
+   "RDGs": 79,
+   "canonical Rfam": 43,
+   "canonical STAR3D": 49,
+   "canonical refined": 45,
+   "family": "RF03013",
+   "noncanonical Rfam": 4,
+   "noncanonical STAR3D": 5,
+   "noncanonical refined": 5,
+   "pairs": 3,
+   "to Rfam": 20,
+   "to STAR3D": 33
+  },
+  {
+   "RDGs": 12,
+   "canonical Rfam": 17,
+   "canonical STAR3D": 18,
+   "canonical refined": 18,
+   "family": "RF00059",
+   "noncanonical Rfam": 7,
+   "noncanonical STAR3D": 7,
+   "noncanonical refined": 7,
+   "pairs": 1,
+   "to Rfam": 0,
+   "to STAR3D": 3
+  },
+  {
+   "RDGs": 29,
+   "canonical Rfam": 19,
+   "canonical STAR3D": 19,
+   "canonical refined": 19,
+   "family": "RF00442",
+   "noncanonical Rfam": 11,
+   "noncanonical STAR3D": 10,
+   "noncanonical refined": 11,
+   "pairs": 1,
+   "to Rfam": 2,
+   "to STAR3D": 1
+  },
+  {
+   "RDGs": 0,
+   "canonical Rfam": 21,
+   "canonical STAR3D": 21,
+   "canonical refined": 21,
+   "family": "RF00622",
+   "noncanonical Rfam": 1,
+   "noncanonical STAR3D": 1,
+   "noncanonical refined": 1,
+   "pairs": 1,
+   "to Rfam": 0,
+   "to STAR3D": 0
+  }
+ ],
+ "T8": [
+  {
+   "quantity": "pairs",
+   "value": 696
+  },
+  {
+   "quantity": "RDGs",
+   "value": 27830
+  },
+  {
+   "quantity": "cutoff c (95th percentile of concordant distances, \u00c5)",
+   "value": 5.126
+  },
+  {
+   "quantity": "conflicts in M resolved (Algorithm 1 line 9)",
+   "value": 1410
+  },
+  {
+   "quantity": "matchings of M removed for a conflict with R or C",
+   "value": 2546
+  },
+  {
+   "quantity": "matchings added by gap filling",
+   "value": 2858
+  },
+  {
+   "quantity": "refined residue\u2013residue matchings",
+   "value": 58214
+  },
+  {
+   "quantity": "refined matchings not in Rfam",
+   "value": 2151
+  },
+  {
+   "quantity": "Rfam matchings not in the refined alignment",
+   "value": 2476
+  },
+  {
+   "quantity": "pairs whose alignment changed",
+   "value": 514
+  },
+  {
+   "quantity": "pairs: refined conserves more base pairs than Rfam",
+   "value": 153
+  },
+  {
+   "quantity": "pairs: refined conserves fewer base pairs than Rfam",
+   "value": 8
+  }
+ ],
+ "c": 5.126
+}

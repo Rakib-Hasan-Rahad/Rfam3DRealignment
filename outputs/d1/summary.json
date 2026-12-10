@@ -1,0 +1,29 @@
+{
+ "blast_hits_rejected_by_safety_check": 0,
+ "blast_vs_exact": {
+  "blast_and_exact": 2957,
+  "blast_only": 0,
+  "exact_only": 0
+ },
+ "chain_entries_removed_N_or_X": 835,
+ "clean_chain_entries": 11777,
+ "copies_gt1": 0,
+ "distinct_chains_removed_N_or_X": 833,
+ "distinct_clean_chains": 11624,
+ "families_with_matches": 110,
+ "map_chains_excluded": {
+  "not RNA (polydeoxyribonucleotide)": 20,
+  "not RNA (polydeoxyribonucleotide/polyribonucleotide hybrid)": 18,
+  "obsolete PDB entry (superseded or withdrawn since Rfam 15.1)": 122
+ },
+ "matches": 2459,
+ "places_not_used": 8,
+ "rna_chain_entries": 12612,
+ "row_choice": {
+  "#=GR tag names this chain": 2,
+  "identical gapped rows": 169,
+  "single row": 2288
+ },
+ "seed_rows_removed_iupac": 474,
+ "trimmed": 1859
+}

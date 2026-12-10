@@ -1,0 +1,14 @@
+{
+ "families_ss_cons": 4227,
+ "map_chain_status": {
+  "no|": 122,
+  "yes|polydeoxyribonucleotide": 20,
+  "yes|polydeoxyribonucleotide/polyribonucleotide hybrid": 18,
+  "yes|polyribonucleotide": 12612
+ },
+ "map_entries": 3989,
+ "map_rows": 12772,
+ "rcsb_entries_returned": 3965,
+ "seed_rows": 109390,
+ "seed_rows_ambiguous": 474
+}
